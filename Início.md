@@ -1,0 +1,1 @@
+[Configuração do banco de dados](https://github.com/JoaoCapoAlm/TesteEntrevista/wiki/Configura%C3%A7%C3%A3o-e-atualiza%C3%A7%C3%A3o-banco-de-dados)
